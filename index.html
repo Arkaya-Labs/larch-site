@@ -170,7 +170,7 @@
 <span class="c"><span class="p" aria-hidden="true">$ </span>curl -fsSL https://larch-engine.com/install.sh | bash</span>
 
 <span class="m"># Windows (PowerShell)</span>
-<span class="c"><span class="p" aria-hidden="true">&gt; </span>irm https://larch-engine.com/install.ps1 | iex</span></pre>
+<span class="c"><span class="p" aria-hidden="true">&gt; </span>&amp; ([scriptblock]::Create((irm https://github.com/Arkaya-Labs/Larch/releases/latest/download/install.ps1))) --channel candidate</span></pre>
   </div>
 </section>
 
