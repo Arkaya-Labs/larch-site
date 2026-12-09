@@ -13,9 +13,9 @@ reading files there, so the stars and the lit tower window will not move.
   with the Questions section. robots.txt, sitemap.xml and llms.txt sit next to index.html.
 - Larch is one product: an AI engine with a built-in agent. Don't present "Larch engine" and "Larch" as two
   products.
-- Vercel Speed Insights: index.html loads /_vercel/speed-insights/script.js. Vercel serves that path only
-  once Speed Insights is enabled for the project in the dashboard; until then, and when serving locally, it
-  is a harmless 404.
+- Vercel Speed Insights and Web Analytics: index.html loads /_vercel/speed-insights/script.js and
+  /_vercel/insights/script.js. Vercel serves each path only once that feature is enabled for the project in
+  the dashboard; until then, and when serving locally, it is a harmless 404.
 - demos.js: the demo carousel. To add a recording, set a demo's videoSrc and posterSrc and add its tab
   button in index.html. A demo without a recording shows an animated concept (assets/demos/<key>.gif).
 - styles.css: the Arkaya Labs site's stylesheet plus the Larch section at the end.
