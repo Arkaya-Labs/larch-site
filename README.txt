@@ -4,7 +4,8 @@ Plain static HTML with no build step. Serve this folder, e.g. `python3 -m http.s
 http://localhost:8000. Opening index.html straight from disk also works, but browsers block WebGL from
 reading files there, so the stars and the lit tower window will not move.
 
-- vercel.json: no build step. /install.sh and /install.ps1 redirect (302) to the installers in the
+- vercel.json: no build step. /install.sh and /install.ps1 redirect with a 302 (Windows PowerShell 5.1
+  follows 301/302/303/307 but not 308, so never make these permanent) to the installers in the
   latest GitHub release of Arkaya-Labs/Larch. Larch is presented for macOS, Windows and Linux. Version 0.1.0
   ships for Macs only, so the install note and the hardware answer say the Windows and Linux installers
   follow soon; when they ship, remove those two notes and "installer coming soon" in the hardware table.
