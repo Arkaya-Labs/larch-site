@@ -163,14 +163,14 @@
       <span class="kind lx-kind">Open source · Apache 2.0</span>
       <h2 id="install-title">Install Larch</h2>
       <p class="lede">Run one command. The Larch Setup window asks whether you want the app, the command line tools or both, and offers a model that fits your memory.</p>
-      <p class="lede">Larch is built for macOS, Windows and Linux. Version 0.1.0 is out for Macs with Apple silicon; the Windows and Linux builds follow soon, and until then their install command says so and stops without changing anything.</p>
+      <p class="lede">Larch installs on Windows and on Macs with Apple silicon. On a Mac you can also use the <a href="https://github.com/Arkaya-Labs/Larch/releases/latest/download/larch-installer-aarch64-apple-darwin.dmg">.dmg</a>. The Linux installer comes in the next release; until then, <a href="https://github.com/Arkaya-Labs/Larch/blob/dev/docs/build.md">build Larch from source</a>.</p>
       <p class="lede"><a href="https://github.com/Arkaya-Labs/Larch">Source code</a> · <a href="https://github.com/Arkaya-Labs/Larch/blob/main/docs/install.md">Install guide</a> · <a href="https://github.com/Arkaya-Labs/Larch/tree/main/docs">Documentation</a> · <a href="https://github.com/Arkaya-Labs/Larch/blob/main/CHANGELOG.md">Release notes</a></p>
     </div>
-    <pre class="lx-term" aria-label="Install commands"><span class="m"># macOS and Linux</span>
-<span class="c"><span class="p" aria-hidden="true">$ </span>curl -fsSL https://larch-engine.com/install.sh | bash</span>
+    <pre class="lx-term" aria-label="Install commands"><span class="m"># Windows (PowerShell)</span>
+<span class="c"><span class="p" aria-hidden="true">&gt; </span>&amp; ([scriptblock]::Create((irm https://github.com/Arkaya-Labs/Larch/releases/latest/download/install.ps1)))</span>
 
-<span class="m"># Windows (PowerShell)</span>
-<span class="c"><span class="p" aria-hidden="true">&gt; </span>irm https://larch-engine.com/install.ps1 | iex</span></pre>
+<span class="m"># macOS (Apple silicon)</span>
+<span class="c"><span class="p" aria-hidden="true">$ </span>curl -fsSL https://github.com/Arkaya-Labs/Larch/releases/latest/download/install.sh | bash</span></pre>
   </div>
 </section>
 
